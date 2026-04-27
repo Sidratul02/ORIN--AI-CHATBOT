@@ -618,7 +618,6 @@ For issues or questions:
 - Built with [Groq API](https://groq.com)
 - UI powered by [Streamlit](https://streamlit.io)
 - Model: [LLaMA 3.3](https://www.meta.com/research/llama/) by Meta
-- Thanks to the open-source community
 
 ---
 
