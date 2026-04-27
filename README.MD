@@ -593,24 +593,6 @@ RUN pip install -r requirements.txt
 COPY . .
 CMD ["streamlit", "run", "app.py"]
 ```
-
----
-
-## 📄 License
-
-This project is open source. Feel free to use and modify for your needs.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Areas for improvement:
-- Add conversation persistence (database storage)
-- Implement user authentication
-- Add support for additional models
-- Create web-based settings panel
-- Add conversation export features
-
 ---
 
 ## 📞 Support
